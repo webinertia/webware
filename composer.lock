@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "2e9597c28754080cfc7abdb667043967",
+    "content-hash": "235775cae2dea3d45ebee76da97c9bf5",
     "packages": [
         {
             "name": "brick/math",
@@ -5864,7 +5864,7 @@
             "dist": {
                 "type": "path",
                 "url": "../webware-acl",
-                "reference": "6345189e267a0f74755290b6d39a8a8bed8e1f38"
+                "reference": "acd045e46b1bac2343b250fc0e87339cac538c91"
             },
             "require": {
                 "fig/http-message-util": "^1.1",
@@ -5891,7 +5891,7 @@
                 "webware/webware-message": "^1.0.0-beta.3",
                 "webware/webware-phpdb": "^1.0.0-alpha.1",
                 "webware/webware-theme": "^1.0.0-alpha.1",
-                "webware/webware-tools": "2.0"
+                "webware/webware-tools": "^2.0"
             },
             "require-dev": {
                 "giorgiosironi/eris": "^1.3",
@@ -5959,7 +5959,7 @@
             "dist": {
                 "type": "path",
                 "url": "../webware-admin",
-                "reference": "2adb99d6492e9f8ac782d327020bb35454e256a0"
+                "reference": "9fd7ed8e9a71a4989fa7fac07a4547c1db079a8d"
             },
             "require": {
                 "laminas/laminas-diactoros": "^3.10.1",
@@ -5978,7 +5978,7 @@
                 "psr/http-server-handler": "^1.0",
                 "psr/http-server-middleware": "^1.0",
                 "webware/webware-core": "^1.0.0-alpha.8",
-                "webware/webware-tools": "2.0"
+                "webware/webware-tools": "^2.0"
             },
             "require-dev": {
                 "infection/infection": "^0.35.0",
@@ -7117,7 +7117,7 @@
             "dist": {
                 "type": "path",
                 "url": "../webware-usermanager",
-                "reference": "b775890fd7ce9f402e53d436aca47f54ba00cffa"
+                "reference": "e6eaa65b33257d901ff4756f011128c24431e158"
             },
             "require": {
                 "fig/http-message-util": "^1.1",
@@ -7155,7 +7155,7 @@
                 "webware/webware-mailer": "^1.0.0-beta.5",
                 "webware/webware-message": "^1.0.0-beta.2",
                 "webware/webware-phpdb": "^1.0.0-alpha.1",
-                "webware/webware-tools": "2.0"
+                "webware/webware-tools": "^2.0"
             },
             "require-dev": {
                 "infection/infection": "^0.35.0",
