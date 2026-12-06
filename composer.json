@@ -78,7 +78,7 @@
         "webware/webware-navigation": "1.0.x-dev",
         "webware/webware-phpdb": "1.0.x-dev",
         "webware/webware-theme": "1.0.x-dev",
-        "webware/webware-tools": "2.0",
+        "webware/webware-tools": "^2.0",
         "webware/webware-usermanager": "^1.0.0-alpha.4"
     },
     "require-dev": {
