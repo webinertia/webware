@@ -25,6 +25,7 @@ $cacheConfig = [
 
 $aggregator = new ConfigAggregator(
     [
+        \Webware\ConfigManager\ConfigProvider::class,
         \PhpDb\Validator\ConfigProvider::class,
         \PhpDb\WebwareProvider::class,
         \Laminas\InputFilter\ConfigProvider::class,
