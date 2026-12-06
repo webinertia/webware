@@ -12,9 +12,9 @@ declare(strict_types=1);
  * file that was distributed with this source code.
  */
 
-namespace App\Http\RequestHandler\Container;
+namespace App\Http\Handler\Container;
 
-use App\Http\RequestHandler\HomePageHandler;
+use App\Http\Handler\HomePageHandler;
 use Mezzio\Template\TemplateRendererInterface;
 use Psr\Container\ContainerExceptionInterface;
 use Psr\Container\ContainerInterface;

@@ -12,9 +12,9 @@ declare(strict_types=1);
  * file that was distributed with this source code.
  */
 
-namespace AppTest\Http\RequestHandler;
+namespace AppTest\Http\Handler;
 
-use App\Http\RequestHandler\HomePageHandler;
+use App\Http\Handler\HomePageHandler;
 use Laminas\Diactoros\Response\HtmlResponse;
 use Mezzio\Template\TemplateRendererInterface;
 use PHPUnit\Framework\Attributes\CoversClass;

@@ -42,7 +42,7 @@ final readonly class RouteProvider implements RouteProviderInterface
         $routeCollector->get(
             path      : '/',
             middleware: $middlewareFactory->prepare([
-                Http\RequestHandler\HomePageHandler::class,
+                Http\Handler\HomePageHandler::class,
             ]),
             name      : Configuration::getRouteNamePrefix() . 'home',
         )->setOptions([

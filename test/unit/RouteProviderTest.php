@@ -14,7 +14,7 @@ declare(strict_types=1);
 
 namespace AppTest;
 
-use App\Http\RequestHandler\HomePageHandler;
+use App\Http\Handler\HomePageHandler;
 use App\RouteProvider;
 use Mezzio\MiddlewareFactoryInterface;
 use Mezzio\Router\Route;
