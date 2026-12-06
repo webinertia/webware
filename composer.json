@@ -28,7 +28,8 @@
                 "symlink": true,
                 "reference": "auto",
                 "versions": {
-                    "webware/webware-theme": "1.0.x-dev"
+                    "webware/webware-theme":  "1.0.x-dev",
+                    "webware/webware-tools":  "2.0.0"
                 }
             }
         },
@@ -77,6 +78,7 @@
         "webware/webware-navigation": "1.0.x-dev",
         "webware/webware-phpdb": "1.0.x-dev",
         "webware/webware-theme": "1.0.x-dev",
+        "webware/webware-tools": "2.0",
         "webware/webware-usermanager": "^1.0.0-alpha.4"
     },
     "require-dev": {
@@ -85,8 +87,7 @@
         "phpunit/phpunit": "^13.4.4",
         "roave/backward-compatibility-check": "^8.21.0",
         "roave/security-advisories": "dev-master",
-        "webware/traccio": "1.1.x-dev",
-        "webware/webware-tools": "^1.0.0-rc.14"
+        "webware/traccio": "1.1.x-dev"
     },
     "autoload": {
         "psr-4": {

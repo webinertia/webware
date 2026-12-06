@@ -12,10 +12,10 @@ declare(strict_types=1);
  * file that was distributed with this source code.
  */
 
-namespace AppTest\Http\RequestHandler\Container;
+namespace AppTest\Http\Handler\Container;
 
-use App\Http\RequestHandler\Container\HomePageHandlerFactory;
-use App\Http\RequestHandler\HomePageHandler;
+use App\Http\Handler\Container\HomePageHandlerFactory;
+use App\Http\Handler\HomePageHandler;
 use Mezzio\Template\TemplateRendererInterface;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\Attributes\CoversMethod;

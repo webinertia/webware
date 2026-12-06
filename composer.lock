@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "af6cc0864fab1bb748c06aa083f7a74f",
+    "content-hash": "2e9597c28754080cfc7abdb667043967",
     "packages": [
         {
             "name": "brick/math",
@@ -5864,7 +5864,7 @@
             "dist": {
                 "type": "path",
                 "url": "../webware-acl",
-                "reference": "387c35bf10e15a7ed4d720149225c7f23a957b85"
+                "reference": "6345189e267a0f74755290b6d39a8a8bed8e1f38"
             },
             "require": {
                 "fig/http-message-util": "^1.1",
@@ -5890,7 +5890,8 @@
                 "webware/webware-log": "^2.0.0-alpha.1",
                 "webware/webware-message": "^1.0.0-beta.3",
                 "webware/webware-phpdb": "^1.0.0-alpha.1",
-                "webware/webware-theme": "^1.0.0-alpha.1"
+                "webware/webware-theme": "^1.0.0-alpha.1",
+                "webware/webware-tools": "2.0"
             },
             "require-dev": {
                 "giorgiosironi/eris": "^1.3",
@@ -5899,8 +5900,7 @@
                 "phpunit/phpunit": "^13.4.4",
                 "roave/backward-compatibility-check": "^8.21.0",
                 "roave/security-advisories": "dev-master",
-                "webware/webware-console": "1.0.x-dev",
-                "webware/webware-tools": "^1.1.8"
+                "webware/webware-console": "1.0.x-dev"
             },
             "type": "library",
             "autoload": {
@@ -5959,7 +5959,7 @@
             "dist": {
                 "type": "path",
                 "url": "../webware-admin",
-                "reference": "a2b5c28607d56c97d6a6ab9d226f0605ea2608d3"
+                "reference": "2adb99d6492e9f8ac782d327020bb35454e256a0"
             },
             "require": {
                 "laminas/laminas-diactoros": "^3.10.1",
@@ -5977,7 +5977,8 @@
                 "psr/http-message": "^2.0",
                 "psr/http-server-handler": "^1.0",
                 "psr/http-server-middleware": "^1.0",
-                "webware/webware-core": "^1.0.0-alpha.8"
+                "webware/webware-core": "^1.0.0-alpha.8",
+                "webware/webware-tools": "2.0"
             },
             "require-dev": {
                 "infection/infection": "^0.35.0",
@@ -5986,8 +5987,7 @@
                 "phpunit/phpunit": "^13.4.4",
                 "roave/backward-compatibility-check": "^8.21.0",
                 "roave/security-advisories": "dev-master",
-                "webware/coding-standard": "^0.1.0",
-                "webware/webware-tools": "^1.1.8"
+                "webware/coding-standard": "^0.1.0"
             },
             "suggest": {
                 "webware/webware-acl": "Provides the ACL implementation and ACL configuration consumed by the dashboard widget filtering, plus the ACL management UI."
@@ -7076,12 +7076,48 @@
             }
         },
         {
+            "name": "webware/webware-tools",
+            "version": "2.0.0",
+            "dist": {
+                "type": "path",
+                "url": "../webware-tools",
+                "reference": "0edd81439196b786cdd2b78ead19e13c0dc832f2"
+            },
+            "require": {
+                "php": "~8.4.1 || ~8.5.0 || ~8.6.0"
+            },
+            "require-dev": {
+                "roave/security-advisories": "dev-master"
+            },
+            "type": "library",
+            "license": [
+                "BSD-3-Clause"
+            ],
+            "authors": [
+                {
+                    "name": "Joey Smith",
+                    "email": "jsmith@webinertia.net",
+                    "role": "Developer"
+                }
+            ],
+            "description": "CI/CD tool config for the webware.",
+            "keywords": [
+                "mago",
+                "tools",
+                "webware"
+            ],
+            "transport-options": {
+                "symlink": true,
+                "relative": true
+            }
+        },
+        {
             "name": "webware/webware-usermanager",
             "version": "1.0.x-dev",
             "dist": {
                 "type": "path",
                 "url": "../webware-usermanager",
-                "reference": "e4ea68e696bde3f80f6a9ceecd5f097a0f423023"
+                "reference": "b775890fd7ce9f402e53d436aca47f54ba00cffa"
             },
             "require": {
                 "fig/http-message-util": "^1.1",
@@ -7118,7 +7154,8 @@
                 "webware/webware-log": "^2.0.0-alpha.4",
                 "webware/webware-mailer": "^1.0.0-beta.5",
                 "webware/webware-message": "^1.0.0-beta.2",
-                "webware/webware-phpdb": "^1.0.0-alpha.1"
+                "webware/webware-phpdb": "^1.0.0-alpha.1",
+                "webware/webware-tools": "2.0"
             },
             "require-dev": {
                 "infection/infection": "^0.35.0",
@@ -7126,8 +7163,7 @@
                 "phpunit/phpunit": "^13.4.4",
                 "roave/backward-compatibility-check": "^8.21.0",
                 "roave/security-advisories": "dev-master",
-                "webware/webware-console": "1.0.x-dev",
-                "webware/webware-tools": "^1.1.8"
+                "webware/webware-console": "1.0.x-dev"
             },
             "type": "library",
             "autoload": {
@@ -14294,42 +14330,6 @@
             "keywords": [
                 "webware",
                 "webware traccio"
-            ],
-            "transport-options": {
-                "symlink": true,
-                "relative": true
-            }
-        },
-        {
-            "name": "webware/webware-tools",
-            "version": "1.0.x-dev",
-            "dist": {
-                "type": "path",
-                "url": "../webware-tools",
-                "reference": "a48a06227d27cf3336d351325d7a5f2245259985"
-            },
-            "require": {
-                "php": "~8.4.1 || ~8.5.0 || ~8.6.0"
-            },
-            "require-dev": {
-                "roave/security-advisories": "dev-master"
-            },
-            "type": "library",
-            "license": [
-                "BSD-3-Clause"
-            ],
-            "authors": [
-                {
-                    "name": "Joey Smith",
-                    "email": "jsmith@webinertia.net",
-                    "role": "Developer"
-                }
-            ],
-            "description": "CI/CD tool config for the webware.",
-            "keywords": [
-                "mago",
-                "tools",
-                "webware"
             ],
             "transport-options": {
                 "symlink": true,
