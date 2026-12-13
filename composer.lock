@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "235775cae2dea3d45ebee76da97c9bf5",
+    "content-hash": "68161aba58244028fe8806d925dbe732",
     "packages": [
         {
             "name": "brick/math",
@@ -5864,7 +5864,7 @@
             "dist": {
                 "type": "path",
                 "url": "../webware-acl",
-                "reference": "acd045e46b1bac2343b250fc0e87339cac538c91"
+                "reference": "c134dfab8c900cae7f18c2506a2a72b93b852983"
             },
             "require": {
                 "fig/http-message-util": "^1.1",
@@ -5959,7 +5959,7 @@
             "dist": {
                 "type": "path",
                 "url": "../webware-admin",
-                "reference": "9fd7ed8e9a71a4989fa7fac07a4547c1db079a8d"
+                "reference": "4a3eeb6e652b6d1be778b91361d137f7ea31c328"
             },
             "require": {
                 "laminas/laminas-diactoros": "^3.10.1",
@@ -6046,7 +6046,7 @@
             "dist": {
                 "type": "path",
                 "url": "../webware-configmanager",
-                "reference": "211eab6020c825e648dbbfc5af8e7be1dd33f828"
+                "reference": "c18030a64c472f707d322ec5c443a81b6a673b84"
             },
             "require": {
                 "brick/varexporter": "^0.7.0",
@@ -6054,6 +6054,7 @@
                 "php": "~8.4.1 || ~8.5.0 || ~8.6.0",
                 "php-standard-library/type": "^6.4.2",
                 "psr/container": "^2.0",
+                "webware/webware-configmanager-provider-ordering": "^1.0.1",
                 "webware/webware-filewriter": "^1.0.0-alpha.2"
             },
             "require-dev": {
@@ -6134,6 +6135,64 @@
                 "symlink": true,
                 "relative": true
             }
+        },
+        {
+            "name": "webware/webware-configmanager-provider-ordering",
+            "version": "1.0.2",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/webinertia/webware-configmanager-provider-ordering.git",
+                "reference": "5ba7ceccc3d5e58f7b90cf7107029428d0b41237"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/webinertia/webware-configmanager-provider-ordering/zipball/5ba7ceccc3d5e58f7b90cf7107029428d0b41237",
+                "reference": "5ba7ceccc3d5e58f7b90cf7107029428d0b41237",
+                "shasum": ""
+            },
+            "require": {
+                "php": "~8.4.1 || ~8.5.0 || ~8.6.0"
+            },
+            "require-dev": {
+                "infection/infection": "^0.35.0",
+                "laminas/laminas-config-aggregator": "^1.21",
+                "phpbench/phpbench": "^1.7",
+                "phpunit/phpunit": "^13.4.4",
+                "roave/backward-compatibility-check": "^8.21.0",
+                "roave/security-advisories": "dev-master",
+                "webware/webware-tools": "^2.0.0"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Webware\\ConfigManager\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "BSD-3-Clause"
+            ],
+            "authors": [
+                {
+                    "name": "Joey Smith",
+                    "email": "jsmith@webinertia.net",
+                    "role": "Developer"
+                }
+            ],
+            "description": "Config provider ordering declared on the provider itself, shared by webware-configmanager and laminas/laminas-config-aggregator",
+            "keywords": [
+                "config-aggregator",
+                "config-provider",
+                "laminas",
+                "mezzio",
+                "webware"
+            ],
+            "support": {
+                "issues": "https://github.com/webinertia/webware-configmanager-provider-ordering/issues",
+                "source": "https://github.com/webinertia/webware-configmanager-provider-ordering/tree/1.0.2"
+            },
+            "time": "2026-12-12T20:07:12+00:00",
+            "published-time": "2026-12-12T20:07:18+00:00"
         },
         {
             "name": "webware/webware-console",
@@ -7077,11 +7136,11 @@
         },
         {
             "name": "webware/webware-tools",
-            "version": "2.0.0",
+            "version": "2.1.2",
             "dist": {
                 "type": "path",
                 "url": "../webware-tools",
-                "reference": "0edd81439196b786cdd2b78ead19e13c0dc832f2"
+                "reference": "89f1b43082a889592406fd0f4b8dc9021b274c37"
             },
             "require": {
                 "php": "~8.4.1 || ~8.5.0 || ~8.6.0"
@@ -7117,7 +7176,7 @@
             "dist": {
                 "type": "path",
                 "url": "../webware-usermanager",
-                "reference": "e6eaa65b33257d901ff4756f011128c24431e158"
+                "reference": "3267016501b3046e070151c581fe8013890b2ff7"
             },
             "require": {
                 "fig/http-message-util": "^1.1",
@@ -14267,7 +14326,7 @@
             "dist": {
                 "type": "path",
                 "url": "../traccio",
-                "reference": "c07d6408110eea66d0ca8d74d7c242f8a52fdb71"
+                "reference": "43e51b18dff5f92e04b942839f40ef434b274449"
             },
             "require": {
                 "php": "~8.4.1 || ~8.5.0 || ~8.6.0",
